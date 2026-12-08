@@ -1,0 +1,9 @@
+Welcome to AJAX Programming.
+This text is loaded from a text file using AJAX.
+
+data.json
+{
+"name": "Rahul",
+"age": 21,
+"course": "CSE"
+}
